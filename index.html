@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>غرفة المذاكرة الجماعية</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',Tahoma,sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;color:#333}.container{max-width:1400px;margin:0 auto;padding:20px}.header{background:#fff;border-radius:15px;padding:20px;margin-bottom:20px;box-shadow:0 10px 30px rgba(0,0,0,.1);display:flex;justify-content:space-between;align-items:center}.logo{display:flex;align-items:center;gap:15px}.logo-icon{width:50px;height:50px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff}.logo-text h1{font-size:24px;color:#333;margin-bottom:5px}.logo-text p{font-size:14px;color:#666}.user-info{display:flex;align-items:center;gap:15px}.user-avatar{width:45px;height:45px;border-radius:50%;background:linear-gradient(135deg,#f093fb 0%,#f5576c 100%);display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;font-weight:700}.main-layout{display:grid;grid-template-columns:300px 1fr 300px;gap:20px;margin-bottom:20px}@media(max-width:1200px){.main-layout{grid-template-columns:1fr}}.card{background:#fff;border-radius:15px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.1);margin-bottom:20px}.card-title{font-size:18px;font-weight:700;margin-bottom:15px;color:#333;display:flex;align-items:center;gap:10px}.btn{padding:12px 24px;border:none;border-radius:10px;cursor:pointer;font-size:14px;font-weight:700;transition:all .3s;display:inline-flex;align-items:center;gap:8px}.btn-primary{background:#fff;color:#667eea}.btn-success{background:#4CAF50;color:#fff}.btn-warning{background:#ff9800;color:#fff}.room-section{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;border-radius:15px;padding:25px;margin-bottom:20px}.room-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.room-code{background:rgba(255,255,255,.2);padding:10px 20px;border-radius:10px;font-size:20px;font-weight:700;letter-spacing:2px}.timer-container{text-align:center;padding:30px}.timer-display{font-size:72px;font-weight:700;color:#667eea;margin:20px 0;font-family:'Courier New',monospace}.timer-status{font-size:18px;color:#666;margin-bottom:20px}.timer-controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.timer-btn{padding:15px 30px;border:none;border-radius:12px;cursor:pointer;font-size:16px;font-weight:700;transition:all .3s}.timer-btn:hover{transform:scale(1.05)}.start-btn{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff}.pause-btn{background:#ff9800;color:#fff}.reset-btn{background:#f44336;color:#fff}.members-list{list-style:none}.member-item{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;margin-bottom:10px;background:#f8f9fa;transition:all .3s}.member-item:hover{background:#e9ecef;transform:translateX(-5px)}.member-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:16px}.member-info{flex:1}.member-name{font-weight:700;color:#333;margin-bottom:3px}.member-status{font-size:12px;color:#666}.status-indicator{width:10px;height:10px;border-radius:50%;display:inline-block;margin-left:5px}.status-online{background:#4CAF50}.status-studying{background:#2196F3}.status-break{background:#ff9800}.chat-container{height:400px;display:flex;flex-direction:column}.chat-messages{flex:1;overflow-y:auto;padding:15px;background:#f8f9fa;border-radius:10px;margin-bottom:15px}.message{margin-bottom:15px;animation:fadeIn .3s}@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.message-header{display:flex;align-items:center;gap:8px;margin-bottom:5px}.message-author{font-weight:700;color:#667eea;font-size:14px}.message-time{font-size:11px;color:#999}.message-text{background:#fff;padding:10px 15px;border-radius:10px;color:#333;line-height:1.5}.chat-input-container{display:flex;gap:10px}.chat-input{flex:1;padding:12px 15px;border:2px solid #e0e0e0;border-radius:10px;font-size:14px;outline:none;transition:border-color .3s}.chat-input:focus{border-color:#667eea}.send-btn{padding:12px 20px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;border:none;border-radius:10px;cursor:pointer;font-weight:700;transition:transform .3s}.send-btn:hover{transform:scale(1.05)}.task-item{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;margin-bottom:10px;background:#f8f9fa;transition:all .3s}.task-checkbox{width:20px;height:20px;cursor:pointer}.task-content{flex:1}.task-text{color:#333;margin-bottom:3px}.task-completed .task-text{text-decoration:line-through;color:#999}.task-assignee{font-size:12px;color:#667eea}.add-task-form{display:flex;gap:10px;margin-top:15px}.task-input{flex:1;padding:10px;border:2px solid #e0e0e0;border-radius:8px;outline:none}.task-input:focus{border-color:#667eea}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.stat-card{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;padding:20px;border-radius:12px;text-align:center}.stat-value{font-size:32px;font-weight:700;margin-bottom:5px}.stat-label{font-size:14px;opacity:.9}.achievement{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;margin-bottom:10px;background:#fff3cd;border-right:4px solid #ffc107}.achievement-icon{font-size:28px}.achievement-info h4{color:#856404;margin-bottom:3px}.achievement-info p{font-size:12px;color:#856404}.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);z-index:1000;align-items:center;justify-content:center}.modal.active{display:flex}.modal-content{background:#fff;border-radius:20px;padding:30px;max-width:500px;width:90%;animation:slideIn .3s}@keyframes slideIn{from{transform:translateY(-50px);opacity:0}to{transform:translateY(0);opacity:1}}.modal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.modal-title{font-size:24px;font-weight:700;color:#333}.close-btn{background:none;border:none;font-size:28px;cursor:pointer;color:#999}.form-group{margin-bottom:20px}.form-label{display:block;margin-bottom:8px;font-weight:700;color:#333}.form-input{width:100%;padding:12px;border:2px solid #e0e0e0;border-radius:10px;font-size:14px;outline:none}.form-input:focus{border-color:#667eea}.focus-mode{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.95);z-index:2000;display:none;align-items:center;justify-content:center;flex-direction:column;color:#fff}.focus-mode.active{display:flex}.focus-timer{font-size:120px;font-weight:700;margin-bottom:30px;font-family:'Courier New',monospace}.focus-message{font-size:24px;margin-bottom:30px;text-align:center}.exit-focus-btn{padding:15px 40px;background:#fff;color:#333;border:none;border-radius:12px;font-size:18px;font-weight:700;cursor:pointer;transition:transform .3s}.exit-focus-btn:hover{transform:scale(1.05)}.notification{position:fixed;top:20px;right:20px;background:#fff;padding:15px 25px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);display:none;animation:slideInRight .3s;z-index:3000}.notification.show{display:block}@keyframes slideInRight{from{transform:translateX(400px)}to{transform:translateX(0)}}.notification.success{border-right:4px solid #4CAF50}.notification.info{border-right:4px solid #2196F3}@media(max-width:768px){.timer-display{font-size:48px}.focus-timer{font-size:80px}.stats-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="notification" class="notification"><span id="notificationText"></span></div>
+<div id="focusMode" class="focus-mode">
+<div class="focus-timer" id="focusTimerDisplay">25:00</div>
+<div class="focus-message">🎯 وضع التركيز مفعل - استمر في المذاكرة!</div>
+<button class="exit-focus-btn" onclick="exitFocusMode()">خروج من وضع التركيز</button>
+</div>
+<div id="joinModal" class="modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title">الانضمام لغرفة مذاكرة</h2>
+<button class="close-btn" onclick="closeModal('joinModal')">&times;</button>
+</div>
+<div class="form-group">
+<label class="form-label">اسمك</label>
+<input type="text" id="userNameInput" class="form-input" placeholder="أدخل اسمك">
+</div>
+<div class="form-group">
+<label class="form-label">رمز الغرفة</label>
+<input type="text" id="roomCodeInput" class="form-input" placeholder="أدخل رمز الغرفة">
+</div>
+<button class="btn btn-success" style="width:100%" onclick="joinRoom()">انضمام للغرفة</button>
+</div>
+</div>
+<div class="container">
+<div class="header">
+<div class="logo">
+<div class="logo-icon">📚</div>
+<div class="logo-text">
+<h1>غرفة المذاكرة الجماعية</h1>
+<p>ذاكر مع أصدقائك بفعالية أكبر</p>
+</div>
+</div>
+<div class="user-info">
+<div>
+<div id="currentUserName" style="font-weight:700">ضيف</div>
+<div style="font-size:12px;color:#666">النقاط: <span id="userPoints">0</span></div>
+</div>
+<div class="user-avatar" id="userAvatar">ض</div>
+</div>
+</div>
+<div class="room-section">
+<div class="room-header">
+<div>
+<h2 style="margin-bottom:10px">🏠 الغرفة الحالية</h2>
+<div class="room-code" id="roomCodeDisplay">XXXXXX</div>
+</div>
+<div style="display:flex;gap:10px">
+<button class="btn btn-primary" onclick="createRoom()">➕ إنشاء غرفة جديدة</button>
+<button class="btn btn-primary" onclick="openModal('joinModal')">🚪 الانضمام لغرفة</button>
+<button class="btn btn-primary" onclick="copyRoomCode()">📋 نسخ الرمز</button>
+</div>
+</div>
+<div style="display:flex;gap:20px;flex-wrap:wrap">
+<div><strong>عدد المشاركين:</strong> <span id="memberCount">1</span></div>
+<div><strong>الحالة:</strong> <span id="roomStatus">نشط</span></div>
+</div>
+</div>
+<div class="main-layout">
+<div>
+<div class="card">
+<div class="card-title"><span>👥</span><span>المشاركين</span></div>
+<ul class="members-list" id="membersList"></ul>
+</div>
+<div class="card">
+<div class="card-title"><span>📊</span><span>إحصائيات المجموعة</span></div>
+<div class="stats-grid">
+<div class="stat-card"><div class="stat-value" id="totalSessions">0</div><div class="stat-label">جلسات منجزة</div></div>
+<div class="stat-card"><div class="stat-value" id="totalHours">0</div><div class="stat-label">ساعات مذاكرة</div></div>
+<div class="stat-card"><div class="stat-value" id="groupPoints">0</div><div class="stat-label">نقاط المجموعة</div></div>
+<div class="stat-card"><div class="stat-value" id="activeMembers">1</div><div class="stat-label">أعضاء نشطين</div></div>
+</div>
+</div>
+<div class="card">
+<div class="card-title"><span>🏆</span><span>الإنجازات</span></div>
+<div id="achievementsList">
+<div class="achievement">
+<div class="achievement-icon">🌟</div>
+<div class="achievement-info"><h4>البداية الأولى</h4><p>أكمل أول جلسة مذاكرة</p></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div class="card">
+<div class="timer-container">
+<h2 style="margin-bottom:10px">⏱️ مؤقت Pomodoro الجماعي</h2>
+<div class="timer-status" id="timerStatus">جاهز للبدء</div>
+<div class="timer-display" id="timerDisplay">25:00</div>
+<div class="timer-controls">
+<button class="timer-btn start-btn" onclick="startTimer()">▶️ بدء</button>
+<button class="timer-btn pause-btn" onclick="pauseTimer()">⏸️ إيقاف مؤقت</button>
+<button class="timer-btn reset-btn" onclick="resetTimer()">🔄 إعادة</button>
+<button class="timer-btn" style="background:#9c27b0;color:#fff" onclick="toggleFocusMode()">🎯 وضع التركيز</button>
+</div>
+<div style="margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+<button class="btn btn-warning" onclick="setTimerMode(25)">25 دقيقة</button>
+<button class="btn btn-warning" onclick="setTimerMode(45)">45 دقيقة</button>
+<button class="btn btn-warning" onclick="setTimerMode(60)">60 دقيقة</button>
+<button class="btn btn-success" onclick="setTimerMode(5)">☕ راحة 5 دقائق</button>
+</div>
+</div>
+</div>
+<div class="card">
+<div class="card-title"><span>✅</span><span>مهام المجموعة</span></div>
+<div id="tasksList"></div>
+<div class="add-task-form">
+<input type="text" id="taskInput" class="task-input" placeholder="أضف مهمة جديدة...">
+<button class="btn btn-success" onclick="addTask()">➕ إضافة</button>
+</div>
+</div>
+</div>
+<div>
+<div class="card">
+<div class="card-title"><span>💬</span><span>الدردشة</span></div>
+<div class="chat-container">
+<div class="chat-messages" id="chatMessages">
+<div class="message">
+<div class="message-header">
+<span class="message-author">النظام</span>
+<span class="message-time">الآن</span>
+</div>
+<div class="message-text">مرحباً بك في غرفة المذاكرة! 🎉</div>
+</div>
+</div>
+<div class="chat-input-container">
+<input type="text" id="chatInput" class="chat-input" placeholder="اكتب رسالتك..." onkeypress="handleChatKeypress(event)">
+<button class="send-btn" onclick="sendMessage()">إرسال</button>
+</div>
+</div>
+</div>
+<div class="card">
+<div class="card-title"><span>⚡</span><span>إجراءات سريعة</span></div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<button class="btn btn-primary" style="width:100%" onclick="sendMotivation()">💪 رسالة تحفيزية عشوائية</button>
+<button class="btn btn-warning" style="width:100%" onclick="takeBreak()">☕ اقتراح استراحة</button>
+<button class="btn btn-success" style="width:100%" onclick="celebrateSession()">🎉 الاحتفال بإنجاز جلسة</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+let currentUser={name:'ضيف',points:0,avatar:'ض'},roomCode=generateRoomCode(),members=[],tasks=[],messages=[],timerInterval=null,timeLeft=25*60,isTimerRunning=false,totalSessions=0,groupPoints=0;const motivations=["أنت تستطيع! 💪","استمر، النجاح قريب! 🌟","كل دقيقة مذاكرة تقربك من هدفك! 📚","أنت الأفضل! لا تستسلم! 🔥","المثابرة مفتاح النجاح! 🗝️","فخر المجموعة بك! 👏","أنت تصنع الفرق! ✨","ثق بنفسك، أنت قادر! 💯"];window.onload=function(){loadData();updateDisplay();addMember(currentUser.name,'online')};function generateRoomCode(){return Math.random().toString(36).substring(2,8).toUpperCase()}function openModal(a){document.getElementById(a).classList.add('active')}function closeModal(a){document.getElementById(a).classList.remove('active')}function createRoom(){roomCode=generateRoomCode();members=[];tasks=[];messages=[];totalSessions=0;groupPoints=0;addMember(currentUser.name,'online');updateDisplay();showNotification('تم إنشاء غرفة جديدة بنجاح!','success');addSystemMessage(`تم إنشاء غرفة جديدة برمز: ${roomCode}`)}function joinRoom(){const a=document.getElementById('userNameInput').value.trim(),b=document.getElementById('roomCodeInput').value.trim().toUpperCase();if(!a||!b){showNotification('الرجاء إدخال الاسم ورمز الغرفة','info');return}currentUser.name=a;currentUser.avatar=a.charAt(0);roomCode=b;document.getElementById('currentUserName').textContent=a;document.getElementById('userAvatar').textContent=currentUser.avatar;addMember(a,'online');closeModal('joinModal');updateDisplay();showNotification(`مرحباً ${a}! تم الانضمام للغرفة`,'success');addSystemMessage(`${a} انضم للغرفة! 🎉`)}function copyRoomCode(){navigator.clipboard.writeText(roomCode).then(()=>showNotification('تم نسخ رمز الغرفة!','success'))}function addMember(a,b){members.push({name:a,status:b,avatar:a.charAt(0),color:getRandomColor()});updateMembersList()}function updateMembersList(){const a=document.getElementById('membersList');a.innerHTML='';members.forEach(b=>{const c=document.createElement('li');c.className='member-item';c.innerHTML=`<div class="member-avatar" style="background: ${b.color}">${b.avatar}</div><div class="member-info"><div class="member-name">${b.name}</div><div class="member-status"><span class="status-indicator status-${b.status}"></span>${getStatusText(b.status)}</div></div>`;a.appendChild(c)});document.getElementById('memberCount').textContent=members.length;document.getElementById('activeMembers').textContent=members.filter(a=>'offline'!==a.status).length}function getStatusText(a){return{online:'متصل',studying:'يذاكر',break:'في راحة'}[a]||a}function getRandomColor(){return['#667eea','#764ba2','#f093fb','#f5576c','#4facfe','#00f2fe','#43e97b','#fa709a'][Math.floor(8*Math.random())]}function startTimer(){if(isTimerRunning)return;isTimerRunning=true;document.getElementById('timerStatus').textContent='⏰ جاري المذاكرة...';timerInterval=setInterval(()=>{timeLeft>0?(timeLeft--,updateTimerDisplay(),document.getElementById('focusMode').classList.contains('active')&&(document.getElementById('focusTimerDisplay').textContent=formatTime(timeLeft))):completeTimer()},1000);showNotification('بدأت الجلسة! ركز واستمر 💪','success');addSystemMessage('بدأت جلسة مذاكرة جديدة! 🚀')}function pauseTimer(){if(!isTimerRunning)return;clearInterval(timerInterval);isTimerRunning=false;document.getElementById('timerStatus').textContent='⏸️ متوقف مؤقتاً';showNotification('تم إيقاف المؤقت مؤقتاً','info')}function resetTimer(){clearInterval(timerInterval);isTimerRunning=false;timeLeft=25*60;updateTimerDisplay();document.getElementById('timerStatus').textContent='جاهز للبدء';document.getElementById('focusTimerDisplay').textContent='25:00'}function setTimerMode(a){clearInterval(timerInterval);isTimerRunning=false;timeLeft=60*a;updateTimerDisplay();document.getElementById('timerStatus').textContent=`وضع ${a} دقيقة`;showNotification(`تم ضبط المؤقت على ${a} دقيقة`,'info')}function completeTimer(){clearInterval(timerInterval);isTimerRunning=false;totalSessions++;groupPoints+=10;currentUser.points+=10;updateDisplay();saveData();showNotification('🎉 أحسنت! أكملت الجلسة بنجاح!','success');addSystemMessage('جلسة مكتملة! +10 نقاط للمجموعة 🏆');celebrateSession()}function updateTimerDisplay(){document.getElementById('timerDisplay').textContent=formatTime(timeLeft)}function formatTime(a){return`${Math.floor(a/60).toString().padStart(2,'0')}:${(a%60).toString().padStart(2,'0')}`}function toggleFocusMode(){const a=document.getElementById('focusMode');a.classList.contains('active')?exitFocusMode():(a.classList.add('active'),document.getElementById('focusTimerDisplay').textContent=formatTime(timeLeft),showNotification('وضع التركيز مفعل! 🎯','success'))}function exitFocusMode(){document.getElementById('focusMode').classList.remove('active')}function sendMessage(){const a=document.getElementById('chatInput'),b=a.value.trim();if(!b)return;const c={author:currentUser.name,text:b,time:new Date().toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'})};messages.push(c);displayMessage(c);a.value='';setTimeout(()=>simulateReply(),2000)}function handleChatKeypress(a){'Enter'===a.key&&sendMessage()}function displayMessage(a){const b=document.getElementById('chatMessages'),c=document.createElement('div');c.className='message';c.innerHTML=`<div class="message-header"><span class="message-author">${a.author}</span><span class="message-time">${a.time}</span></div><div class="message-text">${a.text}</div>`;b.appendChild(c);b.scrollTop=b.scrollHeight}function addSystemMessage(a){displayMessage({author:'النظام',text:a,time:new Date().toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'})})}function simulateReply(){const a=["ممتاز! استمر 💪","أنا أيضاً أذاكر الآن 📚","نستطيع فعلها معاً! 🎯","ركزوا يا جماعة! 🔥","بعد الجلسة نأخذ استراحة ☕"],b=members[Math.floor(members.length*Math.random())];b&&b.name!==currentUser.name&&displayMessage({author:b.name,text:a[Math.floor(a.length*Math.random())],time:new Date().toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'})})}function addTask(){const a=document.getElementById('taskInput'),b=a.value.trim();if(!b)return;tasks.push({id:Date.now(),text:b,completed:false,assignee:currentUser.name});a.value='';updateTasksList();saveData();showNotification('تم إضافة المهمة!','success')}function toggleTask(a){const b=tasks.find(c=>c.id===a);b&&(b.completed=!b.completed,updateTasksList(),saveData(),b.completed&&(groupPoints+=5,updateDisplay(),showNotification('أحسنت! +5 نقاط 🎉','success')))}function updateTasksList(){const a=document.getElementById('tasksList');a.innerHTML='';tasks.forEach(b=>{const c=document.createElement('div');c.className=`task-item ${b.completed?'task-completed':''}`;c.innerHTML=`<input type="checkbox" class="task-checkbox" ${b.completed?'checked':''} onchange="toggleTask(${b.id})"><div class="task-content"><div class="task-text">${b.text}</div><div class="task-assignee">👤 ${b.assignee}</div></div>`;a.appendChild(c)})}function sendMotivation(){displayMessage({author:currentUser.name,text:motivations[Math.floor(motivations.length*Math.random())],time:new Date().toLocaleTimeString('ar-SA',{hour:'2-digit',minute:'2-digit'})});showNotification('رسالة تحفيزية مرسلة! 💪','success')}function takeBreak(){setTimerMode(5);addSystemMessage('وقت الاستراحة! ☕ خذ 5 دقائق راحة');showNotification('اقترح استراحة 5 دقائق ☕','info')}function celebrateSession(){showNotification('🎊 احتفال! أنتم رائعون! 🎊','success');for(let a=0;a<20;a++)setTimeout(()=>addSystemMessage(`${['🎉','🎊','✨','🌟','💫'][Math.floor(5*Math.random())]} احتفال!`),200*a)}function showNotification(a,b='info'){const c=document.getElementById('notification');document.getElementById('notificationText').textContent=a;c.className=`notification ${b} show`;setTimeout(()=>c.classList.remove('show'),3000)}function saveData(){localStorage.setItem('studyRoomData',JSON.stringify({currentUser,roomCode,members,tasks,messages,totalSessions,groupPoints}))}function loadData(){const a=localStorage.getItem('studyRoomData');if(a){const b=JSON.parse(a);Object.assign(currentUser,b.currentUser||{});roomCode=b.roomCode||roomCode;members=b.members||[];tasks=b.tasks||[];messages=b.messages||[];totalSessions=b.totalSessions||0;groupPoints=b.groupPoints||0;document.getElementById('currentUserName').textContent=currentUser.name;document.getElementById('userAvatar').textContent=currentUser.avatar;document.getElementById('roomCodeDisplay').textContent=roomCode;updateMembersList();updateTasksList();messages.forEach(a=>displayMessage(a))}}function updateDisplay(){document.getElementById('roomCodeDisplay').textContent=roomCode;document.getElementById('userPoints').textContent=currentUser.points;document.getElementById('totalSessions').textContent=totalSessions;document.getElementById('totalHours').textContent=Math.round(25*totalSessions/60);document.getElementById('groupPoints').textContent=groupPoints}setInterval(saveData,30000);
+</script>
+</body>
+</html>
